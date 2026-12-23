@@ -1,0 +1,14 @@
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+# Build artifacts
+.env
+.env.*
+!.env.example
+*.log
+*.class # For Java
+.DS_Store
+Thumbs.db
